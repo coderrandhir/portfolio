@@ -1,0 +1,25 @@
+Randhir Kumar
+Web Developer
+
+Email: randhirkushwaha60@gmail.com
+Phone: +91 9546647295
+Location: New Delhi, India
+
+SUMMARY
+Passionate web developer focused on building responsive and user-friendly web applications.
+
+SKILLS
+- HTML, CSS, JavaScript
+- React.js
+- Git and GitHub
+- Responsive Web Design
+
+EXPERIENCE
+Web Developer
+LLM Engineer
+- Built and deployed modern portfolio and business websites.
+
+PROJECTS
+1. Project One - Create a movie recomendation websites.
+2. Project Two - Create a ERP system that manages all the activity in our college that manage all the activities,including attendence , assignment,and tracking all the activities.
+3. Project Three - Create a virtual assistance that helps to find answer easily according to the requiremnent that helps us to gain the working exprience in accordance.

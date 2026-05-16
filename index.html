@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="header">
+      <nav class="nav container">
+        <h1 class="logo">My Portfolio</h1>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="nav-controls">
+          <button id="themeToggle" class="theme-toggle" aria-label="Toggle theme">
+            Light Mode
+          </button>
+          <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section id="home" class="hero-section">
+        <div class="hero container">
+          <div class="hero-text">
+            <p class="tag">Hello, I am</p>
+            <h2>Randhir Kumar</h2>
+            <p class="role">Software Engineer</p>
+            <p class="intro">
+              I build clean, modern, and user friendly websites.
+            </p>
+            <div class="hero-actions">
+              <a href="#contact" class="btn">Hire Me</a>
+              <a href="assets/cv.txt" class="btn btn-secondary" download
+                >Download CV</a
+              >
+              <button id="shareBtn" class="btn btn-secondary">Share Profile</button>
+            </div>
+            <div class="social-links">
+              <a href="https://www.linkedin.com" target="_blank" rel="noreferrer"
+                >LinkedIn</a
+              >
+              <a href="https://github.com" target="_blank" rel="noreferrer"
+                >GitHub</a
+              >
+              <a href="https://www.instagram.com" target="_blank" rel="noreferrer"
+                >Instagram</a
+              >
+            </div>
+          </div>
+          <div class="hero-image">
+            <img
+              src="assets/profile.jpg"
+              alt="Profile Photo"
+              id="profileImg"
+            />
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="section">
+        <div class="container">
+          <h3>About Me</h3>
+          <p>
+            I am a passionate developer with experience in building responsive and
+            attractive websites. I enjoy solving real-world problems with code and
+            continuously learning new technologies.
+          </p>
+        </div>
+      </section>
+
+      <section id="education" class="section">
+        <div class="container">
+          <h3>Education</h3>
+          <div class="education-list">
+            <div class="education-item">
+              <h4>Bachelor of Technology in Computer Science</h4>
+              <p>Dr. A.P.J. Abdul Kalam Technical University , Lucknow, 2022 - 2026</p>
+              <p>Grade: 8.5/10</p>
+            </div>
+            <div class="education-item12">
+              <h4>Intermediate</h4>
+              <p>JLNM college ,Ghorasahan,2020-2022</p>
+              <p>focuses in PCM.</p>
+            </div>
+            <div class="education-item">
+              <h4>High School</h4>
+              <p>Holy Cross Public School,Muzaffarpur,2019-2020</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      
+      <section id="skills" class="section">
+        <div class="container">
+          <h3 class="skilss">Skills</h3>
+          <div class="skills-grid">
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>JavaScript</span>
+            <span>React</span>
+            <span>Git & GitHub</span>
+          </div>
+        </div>
+      </section>
+
+      <section id="projects" class="section">
+        <div class="container">
+          <h3>Projects</h3>
+          <div class="projects-grid">
+            <article class="project-card">
+              <h4>Project One</h4>
+              <p>Movie Reccomendation system.</p>
+            </article>
+            <article class="project-card">
+              <h4>Project Two</h4>
+              <p>Virtual Assistant.</p>
+            </article>
+            <article class="project-card">
+              <h4>Project Three</h4>
+              <p>ERP SYSTEMS.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="section">
+        <div class="container">
+          <h3>Contact</h3>
+          <form class="contact-form" id="contactForm">
+            <input type="text" placeholder="Your Name" required />
+            <input type="email" placeholder="Your Email" required />
+            <textarea placeholder="Your Message" rows="5" required></textarea>
+            <button type="submit" class="btn">Send Message</button>
+          </form>
+          <p class="contact-info">
+            Email: randhirkushwaha60@gmail.com | Phone: +91 9546647295
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <p>© <span id="year"></span> Randhir Kumar. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
